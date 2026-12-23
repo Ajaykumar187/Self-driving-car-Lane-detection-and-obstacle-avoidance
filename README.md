@@ -15,12 +15,12 @@
 ---
 
 ## 🚗 Overview
-An edge-deployable, CPU-optimized Advanced Driver Assistance System (ADAS) that performs real-time:
+A CPU-only, advisory driver-assistance (ADAS) prototype. It must not be used to control a vehicle. It performs:
 1. **Classical Computer Vision Lane Detection**: Gaussian Smoothing (5x5) -> Canny Edge Detection (50, 150) -> Trapezoidal Region of Interest (ROI) Masking -> Probabilistic Hough Line Transform (`HoughLinesP`).
-2. **Deep Learning Obstacle Detection**: YOLOv8 Nano (`yolov8n.pt`, ~6MB) detecting COCO 80 classes (Cars, Trucks, Buses, Motorcycles, Bicycles, Pedestrians).
-3. **Monocular Metric Distance Estimation**: Class-aware physical scale combined with road ground-plane horizon projection to calculate accurate distance in meters.
+2. **Deep Learning Obstacle Detection**: YOLOv8 Nano (`yolov8n.pt`, ~6MB) pretrained on COCO, keeping six classes (person, bicycle, car, motorcycle, bus, truck).
+3. **Monocular Metric Distance Estimation**: Class-aware physical scale combined with road ground-plane horizon projection to estimate distance in meters. The camera values are assumed, not calibrated, and the estimates have not been checked against measured distances.
 4. **Obstacle Avoidance & Collision Warning**: Dynamic travel corridor monitoring with real-time hazard severity (`SAFE`, `SLOW DOWN`, `BRAKE`).
-5. **Autonomous Navigation Guidance**: Lane Centering, Lane Change, and Emergency Stop trajectory arrows.
+5. **Navigation Advisory**: Steering, lane-change and emergency-stop arrows. It does not check whether the next lane is free.
 
 ---
 
@@ -42,7 +42,7 @@ An edge-deployable, CPU-optimized Advanced Driver Assistance System (ADAS) that 
 ## ⚡ Setup & Execution
 
 ### 1. Install Dependencies
-Ensure you have Python 3.10+ installed:
+The pinned versions match the paper. Use Python 3.13:
 ```bash
 pip install -r requirements.txt
 ```
@@ -54,7 +54,8 @@ python test_distance.py
 
 ### 3. Run Pipeline on Video
 ```bash
-python main.py test_video/test_video6.mp4
+# Test videos are not included. Pass the path to your own file:
+python main.py test_video/test_video.mp4
 ```
 
 ### 4. Run Pipeline on Live Webcam
