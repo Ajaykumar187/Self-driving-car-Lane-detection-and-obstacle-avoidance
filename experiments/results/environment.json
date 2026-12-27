@@ -1,0 +1,9 @@
+{
+  "python": "3.11.9",
+  "opencv": "5.0.0",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cpu",
+  "ultralytics": "8.4.174",
+  "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel"
+}

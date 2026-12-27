@@ -1,0 +1,3544 @@
+{
+  "frames": [
+    {
+      "source": "still",
+      "name": "solidWhiteCurve",
+      "centre": 718,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.84,
+          "box": [
+            258,
+            401,
+            369,
+            470
+          ],
+          "center": [
+            313,
+            435
+          ],
+          "width": 111,
+          "height": 69,
+          "distance": 21.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.78,
+          "box": [
+            140,
+            400,
+            259,
+            466
+          ],
+          "center": [
+            199,
+            433
+          ],
+          "width": 119,
+          "height": 66,
+          "distance": 22.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.61,
+          "box": [
+            371,
+            405,
+            419,
+            442
+          ],
+          "center": [
+            395,
+            423
+          ],
+          "width": 48,
+          "height": 37,
+          "distance": 57.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            65,
+            400,
+            116,
+            431
+          ],
+          "center": [
+            90,
+            415
+          ],
+          "width": 51,
+          "height": 31,
+          "distance": 71.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.48,
+          "box": [
+            563,
+            407,
+            602,
+            431
+          ],
+          "center": [
+            582,
+            419
+          ],
+          "width": 39,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "still",
+      "name": "solidWhiteRight",
+      "centre": 662,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.84,
+          "box": [
+            0,
+            385,
+            125,
+            481
+          ],
+          "center": [
+            62,
+            433
+          ],
+          "width": 125,
+          "height": 96,
+          "distance": 15.8
+        }
+      ]
+    },
+    {
+      "source": "still",
+      "name": "solidYellowCurve",
+      "centre": 679,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.75,
+          "box": [
+            1113,
+            393,
+            1238,
+            465
+          ],
+          "center": [
+            1175,
+            429
+          ],
+          "width": 125,
+          "height": 72,
+          "distance": 22.1
+        }
+      ]
+    },
+    {
+      "source": "still",
+      "name": "solidYellowCurve2",
+      "centre": 689,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "still",
+      "name": "solidYellowLeft",
+      "centre": 660,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.55,
+          "box": [
+            156,
+            397,
+            219,
+            434
+          ],
+          "center": [
+            187,
+            415
+          ],
+          "width": 63,
+          "height": 37,
+          "distance": 66.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.52,
+          "box": [
+            1,
+            405,
+            60,
+            433
+          ],
+          "center": [
+            30,
+            419
+          ],
+          "width": 59,
+          "height": 28,
+          "distance": 73.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            900,
+            392,
+            941,
+            419
+          ],
+          "center": [
+            920,
+            405
+          ],
+          "width": 41,
+          "height": 27,
+          "distance": 74.8
+        }
+      ]
+    },
+    {
+      "source": "still",
+      "name": "whiteCarLaneSwitch",
+      "centre": 703,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "bus",
+      "name": "bus",
+      "centre": 621,
+      "status": "BRAKE",
+      "advice": "BRAKE",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "confidence": 0.85,
+          "box": [
+            76,
+            629,
+            388,
+            1428
+          ],
+          "center": [
+            232,
+            1028
+          ],
+          "width": 312,
+          "height": 799,
+          "distance": 2.0
+        },
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "confidence": 0.85,
+          "box": [
+            1057,
+            608,
+            1279,
+            1384
+          ],
+          "center": [
+            1168,
+            996
+          ],
+          "width": 222,
+          "height": 776,
+          "distance": 2.2
+        },
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "confidence": 0.85,
+          "box": [
+            347,
+            640,
+            544,
+            1356
+          ],
+          "center": [
+            445,
+            998
+          ],
+          "width": 197,
+          "height": 716,
+          "distance": 2.3
+        },
+        {
+          "class_id": 5,
+          "class_name": "bus",
+          "confidence": 0.8,
+          "box": [
+            29,
+            364,
+            1258,
+            1186
+          ],
+          "center": [
+            643,
+            775
+          ],
+          "width": 1229,
+          "height": 822,
+          "distance": 4.3
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0000",
+      "centre": 680,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.63,
+          "box": [
+            0,
+            388,
+            55,
+            488
+          ],
+          "center": [
+            27,
+            438
+          ],
+          "width": 55,
+          "height": 100,
+          "distance": 14.5
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.46,
+          "box": [
+            391,
+            398,
+            441,
+            438
+          ],
+          "center": [
+            416,
+            418
+          ],
+          "width": 50,
+          "height": 40,
+          "distance": 65.1
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0010",
+      "centre": 669,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.64,
+          "box": [
+            0,
+            388,
+            92,
+            490
+          ],
+          "center": [
+            46,
+            439
+          ],
+          "width": 92,
+          "height": 102,
+          "distance": 14.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.48,
+          "box": [
+            480,
+            412,
+            520,
+            438
+          ],
+          "center": [
+            500,
+            425
+          ],
+          "width": 40,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0020",
+      "centre": 663,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.84,
+          "box": [
+            0,
+            385,
+            125,
+            481
+          ],
+          "center": [
+            62,
+            433
+          ],
+          "width": 125,
+          "height": 96,
+          "distance": 15.8
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0030",
+      "centre": 665,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.63,
+          "box": [
+            0,
+            382,
+            155,
+            475
+          ],
+          "center": [
+            77,
+            428
+          ],
+          "width": 155,
+          "height": 93,
+          "distance": 17.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.49,
+          "box": [
+            484,
+            403,
+            522,
+            431
+          ],
+          "center": [
+            503,
+            417
+          ],
+          "width": 38,
+          "height": 28,
+          "distance": 73.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.45,
+          "box": [
+            548,
+            401,
+            589,
+            426
+          ],
+          "center": [
+            568,
+            413
+          ],
+          "width": 41,
+          "height": 25,
+          "distance": 77.3
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0040",
+      "centre": 650,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.71,
+          "box": [
+            32,
+            381,
+            184,
+            469
+          ],
+          "center": [
+            108,
+            425
+          ],
+          "width": 152,
+          "height": 88,
+          "distance": 18.9
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0050",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.7,
+          "box": [
+            67,
+            384,
+            204,
+            467
+          ],
+          "center": [
+            135,
+            425
+          ],
+          "width": 137,
+          "height": 83,
+          "distance": 20.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0060",
+      "centre": 651,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.72,
+          "box": [
+            96,
+            388,
+            226,
+            467
+          ],
+          "center": [
+            161,
+            427
+          ],
+          "width": 130,
+          "height": 79,
+          "distance": 20.5
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.49,
+          "box": [
+            489,
+            408,
+            526,
+            434
+          ],
+          "center": [
+            507,
+            421
+          ],
+          "width": 37,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0070",
+      "centre": 643,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.5,
+          "box": [
+            124,
+            389,
+            248,
+            463
+          ],
+          "center": [
+            186,
+            426
+          ],
+          "width": 124,
+          "height": 74,
+          "distance": 22.5
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.5,
+          "box": [
+            125,
+            389,
+            247,
+            463
+          ],
+          "center": [
+            186,
+            426
+          ],
+          "width": 122,
+          "height": 74,
+          "distance": 33.2
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0080",
+      "centre": 633,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.57,
+          "box": [
+            0,
+            432,
+            36,
+            525
+          ],
+          "center": [
+            18,
+            478
+          ],
+          "width": 36,
+          "height": 93,
+          "distance": 12.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.74,
+          "box": [
+            152,
+            387,
+            266,
+            458
+          ],
+          "center": [
+            209,
+            422
+          ],
+          "width": 114,
+          "height": 71,
+          "distance": 25.2
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.51,
+          "box": [
+            151,
+            388,
+            265,
+            457
+          ],
+          "center": [
+            208,
+            422
+          ],
+          "width": 114,
+          "height": 69,
+          "distance": 37.5
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0090",
+      "centre": 632,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8,
+          "box": [
+            0,
+            399,
+            84,
+            527
+          ],
+          "center": [
+            42,
+            463
+          ],
+          "width": 84,
+          "height": 128,
+          "distance": 10.1
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.47,
+          "box": [
+            179,
+            392,
+            285,
+            458
+          ],
+          "center": [
+            232,
+            425
+          ],
+          "width": 106,
+          "height": 66,
+          "distance": 38.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0100",
+      "centre": 635,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.86,
+          "box": [
+            0,
+            388,
+            131,
+            520
+          ],
+          "center": [
+            65,
+            454
+          ],
+          "width": 131,
+          "height": 132,
+          "distance": 10.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.66,
+          "box": [
+            203,
+            388,
+            305,
+            453
+          ],
+          "center": [
+            254,
+            420
+          ],
+          "width": 102,
+          "height": 65,
+          "distance": 29.5
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0110",
+      "centre": 640,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.88,
+          "box": [
+            0,
+            392,
+            169,
+            517
+          ],
+          "center": [
+            84,
+            454
+          ],
+          "width": 169,
+          "height": 125,
+          "distance": 10.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.7,
+          "box": [
+            229,
+            393,
+            323,
+            454
+          ],
+          "center": [
+            276,
+            423
+          ],
+          "width": 94,
+          "height": 61,
+          "distance": 29.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.52,
+          "box": [
+            553,
+            402,
+            593,
+            428
+          ],
+          "center": [
+            573,
+            415
+          ],
+          "width": 40,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0120",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.89,
+          "box": [
+            0,
+            394,
+            203,
+            510
+          ],
+          "center": [
+            101,
+            452
+          ],
+          "width": 203,
+          "height": 116,
+          "distance": 11.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.5,
+          "box": [
+            556,
+            402,
+            595,
+            430
+          ],
+          "center": [
+            575,
+            416
+          ],
+          "width": 39,
+          "height": 28,
+          "distance": 73.8
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0130",
+      "centre": 670,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.89,
+          "box": [
+            33,
+            397,
+            231,
+            507
+          ],
+          "center": [
+            132,
+            452
+          ],
+          "width": 198,
+          "height": 110,
+          "distance": 12.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.47,
+          "box": [
+            270,
+            397,
+            351,
+            454
+          ],
+          "center": [
+            310,
+            425
+          ],
+          "width": 81,
+          "height": 57,
+          "distance": 30.5
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.48,
+          "box": [
+            558,
+            403,
+            598,
+            431
+          ],
+          "center": [
+            578,
+            417
+          ],
+          "width": 40,
+          "height": 28,
+          "distance": 73.8
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0140",
+      "centre": 670,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.88,
+          "box": [
+            74,
+            396,
+            253,
+            498
+          ],
+          "center": [
+            163,
+            447
+          ],
+          "width": 179,
+          "height": 102,
+          "distance": 13.4
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.72,
+          "box": [
+            0,
+            398,
+            64,
+            490
+          ],
+          "center": [
+            32,
+            444
+          ],
+          "width": 64,
+          "height": 92,
+          "distance": 15.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.47,
+          "box": [
+            558,
+            402,
+            600,
+            431
+          ],
+          "center": [
+            579,
+            416
+          ],
+          "width": 42,
+          "height": 29,
+          "distance": 72.8
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0150",
+      "centre": 678,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.88,
+          "box": [
+            107,
+            397,
+            275,
+            490
+          ],
+          "center": [
+            191,
+            443
+          ],
+          "width": 168,
+          "height": 93,
+          "distance": 14.9
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.72,
+          "box": [
+            0,
+            395,
+            100,
+            486
+          ],
+          "center": [
+            50,
+            440
+          ],
+          "width": 100,
+          "height": 91,
+          "distance": 15.5
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.56,
+          "box": [
+            303,
+            398,
+            374,
+            447
+          ],
+          "center": [
+            338,
+            422
+          ],
+          "width": 71,
+          "height": 49,
+          "distance": 40.5
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0160",
+      "centre": 700,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.81,
+          "box": [
+            138,
+            395,
+            296,
+            485
+          ],
+          "center": [
+            217,
+            440
+          ],
+          "width": 158,
+          "height": 90,
+          "distance": 15.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.83,
+          "box": [
+            0,
+            392,
+            137,
+            480
+          ],
+          "center": [
+            68,
+            436
+          ],
+          "width": 137,
+          "height": 88,
+          "distance": 16.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            316,
+            395,
+            387,
+            445
+          ],
+          "center": [
+            351,
+            420
+          ],
+          "width": 71,
+          "height": 50,
+          "distance": 43.8
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0170",
+      "centre": 706,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.83,
+          "box": [
+            158,
+            399,
+            311,
+            484
+          ],
+          "center": [
+            234,
+            441
+          ],
+          "width": 153,
+          "height": 85,
+          "distance": 16.4
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.85,
+          "box": [
+            0,
+            398,
+            161,
+            479
+          ],
+          "center": [
+            80,
+            438
+          ],
+          "width": 161,
+          "height": 81,
+          "distance": 17.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.55,
+          "box": [
+            328,
+            405,
+            379,
+            445
+          ],
+          "center": [
+            353,
+            425
+          ],
+          "width": 51,
+          "height": 40,
+          "distance": 47.9
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0180",
+      "centre": 712,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8,
+          "box": [
+            192,
+            397,
+            329,
+            476
+          ],
+          "center": [
+            260,
+            436
+          ],
+          "width": 137,
+          "height": 79,
+          "distance": 18.4
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.81,
+          "box": [
+            39,
+            395,
+            194,
+            473
+          ],
+          "center": [
+            116,
+            434
+          ],
+          "width": 155,
+          "height": 78,
+          "distance": 19.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.53,
+          "box": [
+            339,
+            396,
+            393,
+            442
+          ],
+          "center": [
+            366,
+            419
+          ],
+          "width": 54,
+          "height": 46,
+          "distance": 53.5
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.5,
+          "box": [
+            561,
+            401,
+            599,
+            427
+          ],
+          "center": [
+            580,
+            414
+          ],
+          "width": 38,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0190",
+      "centre": 726,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.79,
+          "box": [
+            210,
+            394,
+            341,
+            471
+          ],
+          "center": [
+            275,
+            432
+          ],
+          "width": 131,
+          "height": 77,
+          "distance": 19.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.63,
+          "box": [
+            71,
+            400,
+            186,
+            469
+          ],
+          "center": [
+            128,
+            434
+          ],
+          "width": 115,
+          "height": 69,
+          "distance": 21.4
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            347,
+            397,
+            401,
+            438
+          ],
+          "center": [
+            374,
+            417
+          ],
+          "width": 54,
+          "height": 41,
+          "distance": 64.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            559,
+            400,
+            598,
+            424
+          ],
+          "center": [
+            578,
+            412
+          ],
+          "width": 39,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0200",
+      "centre": 720,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.79,
+          "box": [
+            232,
+            399,
+            354,
+            470
+          ],
+          "center": [
+            293,
+            434
+          ],
+          "width": 122,
+          "height": 71,
+          "distance": 20.9
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            99,
+            396,
+            225,
+            465
+          ],
+          "center": [
+            162,
+            430
+          ],
+          "width": 126,
+          "height": 69,
+          "distance": 22.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            353,
+            397,
+            411,
+            438
+          ],
+          "center": [
+            382,
+            417
+          ],
+          "width": 58,
+          "height": 41,
+          "distance": 64.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.48,
+          "box": [
+            560,
+            402,
+            599,
+            428
+          ],
+          "center": [
+            579,
+            415
+          ],
+          "width": 39,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0210",
+      "centre": 721,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.74,
+          "box": [
+            249,
+            398,
+            364,
+            467
+          ],
+          "center": [
+            306,
+            432
+          ],
+          "width": 115,
+          "height": 69,
+          "distance": 22.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.7,
+          "box": [
+            127,
+            398,
+            233,
+            463
+          ],
+          "center": [
+            180,
+            430
+          ],
+          "width": 106,
+          "height": 65,
+          "distance": 24.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.69,
+          "box": [
+            367,
+            400,
+            417,
+            437
+          ],
+          "center": [
+            392,
+            418
+          ],
+          "width": 50,
+          "height": 37,
+          "distance": 66.7
+        }
+      ]
+    },
+    {
+      "source": "solidWhiteRight",
+      "name": "solidWhiteRight_0220",
+      "centre": 709,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.76,
+          "box": [
+            262,
+            399,
+            376,
+            466
+          ],
+          "center": [
+            319,
+            432
+          ],
+          "width": 114,
+          "height": 67,
+          "distance": 22.6
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.74,
+          "box": [
+            149,
+            399,
+            263,
+            462
+          ],
+          "center": [
+            206,
+            430
+          ],
+          "width": 114,
+          "height": 63,
+          "distance": 24.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.66,
+          "box": [
+            377,
+            404,
+            426,
+            438
+          ],
+          "center": [
+            401,
+            421
+          ],
+          "width": 49,
+          "height": 34,
+          "distance": 68.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            566,
+            402,
+            603,
+            426
+          ],
+          "center": [
+            584,
+            414
+          ],
+          "width": 37,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0000",
+      "centre": 623,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0010",
+      "centre": 651,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.45,
+          "box": [
+            709,
+            397,
+            753,
+            426
+          ],
+          "center": [
+            731,
+            411
+          ],
+          "width": 44,
+          "height": 29,
+          "distance": 72.8
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0020",
+      "centre": 665,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.74,
+          "box": [
+            706,
+            391,
+            751,
+            423
+          ],
+          "center": [
+            728,
+            407
+          ],
+          "width": 45,
+          "height": 32,
+          "distance": 70.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.5,
+          "box": [
+            890,
+            386,
+            920,
+            406
+          ],
+          "center": [
+            905,
+            396
+          ],
+          "width": 30,
+          "height": 20,
+          "distance": 85.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0030",
+      "centre": 696,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.67,
+          "box": [
+            104,
+            396,
+            176,
+            434
+          ],
+          "center": [
+            140,
+            415
+          ],
+          "width": 72,
+          "height": 38,
+          "distance": 66.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            707,
+            389,
+            751,
+            421
+          ],
+          "center": [
+            729,
+            405
+          ],
+          "width": 44,
+          "height": 32,
+          "distance": 70.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.52,
+          "box": [
+            1066,
+            396,
+            1121,
+            428
+          ],
+          "center": [
+            1093,
+            412
+          ],
+          "width": 55,
+          "height": 32,
+          "distance": 70.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            892,
+            383,
+            925,
+            404
+          ],
+          "center": [
+            908,
+            393
+          ],
+          "width": 33,
+          "height": 21,
+          "distance": 83.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0040",
+      "centre": 686,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.64,
+          "box": [
+            200,
+            387,
+            274,
+            425
+          ],
+          "center": [
+            237,
+            406
+          ],
+          "width": 74,
+          "height": 38,
+          "distance": 66.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            892,
+            381,
+            931,
+            405
+          ],
+          "center": [
+            911,
+            393
+          ],
+          "width": 39,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0050",
+      "centre": 676,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.49,
+          "box": [
+            1100,
+            397,
+            1150,
+            429
+          ],
+          "center": [
+            1125,
+            413
+          ],
+          "width": 50,
+          "height": 32,
+          "distance": 70.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.54,
+          "box": [
+            896,
+            385,
+            929,
+            409
+          ],
+          "center": [
+            912,
+            397
+          ],
+          "width": 33,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0060",
+      "centre": 676,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.47,
+          "box": [
+            1096,
+            399,
+            1165,
+            433
+          ],
+          "center": [
+            1130,
+            416
+          ],
+          "width": 69,
+          "height": 34,
+          "distance": 68.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.54,
+          "box": [
+            183,
+            396,
+            235,
+            427
+          ],
+          "center": [
+            209,
+            411
+          ],
+          "width": 52,
+          "height": 31,
+          "distance": 71.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0070",
+      "centre": 666,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            1108,
+            395,
+            1182,
+            433
+          ],
+          "center": [
+            1145,
+            414
+          ],
+          "width": 74,
+          "height": 38,
+          "distance": 66.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.54,
+          "box": [
+            897,
+            392,
+            935,
+            418
+          ],
+          "center": [
+            916,
+            405
+          ],
+          "width": 38,
+          "height": 26,
+          "distance": 76.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.54,
+          "box": [
+            73,
+            402,
+            126,
+            422
+          ],
+          "center": [
+            99,
+            412
+          ],
+          "width": 53,
+          "height": 20,
+          "distance": 85.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0080",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.67,
+          "box": [
+            14,
+            398,
+            107,
+            440
+          ],
+          "center": [
+            60,
+            419
+          ],
+          "width": 93,
+          "height": 42,
+          "distance": 64.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.55,
+          "box": [
+            901,
+            393,
+            940,
+            419
+          ],
+          "center": [
+            920,
+            406
+          ],
+          "width": 39,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0090",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.6,
+          "box": [
+            1133,
+            397,
+            1219,
+            441
+          ],
+          "center": [
+            1176,
+            419
+          ],
+          "width": 86,
+          "height": 44,
+          "distance": 58.3
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            0,
+            399,
+            73,
+            439
+          ],
+          "center": [
+            36,
+            419
+          ],
+          "width": 73,
+          "height": 40,
+          "distance": 65.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.65,
+          "box": [
+            899,
+            398,
+            945,
+            424
+          ],
+          "center": [
+            922,
+            411
+          ],
+          "width": 46,
+          "height": 26,
+          "distance": 76.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0100",
+      "centre": 661,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.71,
+          "box": [
+            1152,
+            395,
+            1247,
+            442
+          ],
+          "center": [
+            1199,
+            418
+          ],
+          "width": 95,
+          "height": 47,
+          "distance": 53.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.67,
+          "box": [
+            905,
+            398,
+            950,
+            426
+          ],
+          "center": [
+            927,
+            412
+          ],
+          "width": 45,
+          "height": 28,
+          "distance": 73.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            255,
+            402,
+            306,
+            429
+          ],
+          "center": [
+            280,
+            415
+          ],
+          "width": 51,
+          "height": 27,
+          "distance": 74.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            195,
+            403,
+            249,
+            430
+          ],
+          "center": [
+            222,
+            416
+          ],
+          "width": 54,
+          "height": 27,
+          "distance": 74.8
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0110",
+      "centre": 656,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.73,
+          "box": [
+            1175,
+            397,
+            1273,
+            448
+          ],
+          "center": [
+            1224,
+            422
+          ],
+          "width": 98,
+          "height": 51,
+          "distance": 38.3
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            909,
+            399,
+            956,
+            430
+          ],
+          "center": [
+            932,
+            414
+          ],
+          "width": 47,
+          "height": 31,
+          "distance": 71.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            316,
+            402,
+            352,
+            424
+          ],
+          "center": [
+            334,
+            413
+          ],
+          "width": 36,
+          "height": 22,
+          "distance": 81.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0120",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8,
+          "box": [
+            1199,
+            397,
+            1279,
+            450
+          ],
+          "center": [
+            1239,
+            423
+          ],
+          "width": 80,
+          "height": 53,
+          "distance": 35.2
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.54,
+          "box": [
+            917,
+            400,
+            961,
+            431
+          ],
+          "center": [
+            939,
+            415
+          ],
+          "width": 44,
+          "height": 31,
+          "distance": 71.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            703,
+            401,
+            741,
+            424
+          ],
+          "center": [
+            722,
+            412
+          ],
+          "width": 38,
+          "height": 23,
+          "distance": 80.1
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0130",
+      "centre": 667,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.69,
+          "box": [
+            1227,
+            399,
+            1279,
+            455
+          ],
+          "center": [
+            1253,
+            427
+          ],
+          "width": 52,
+          "height": 56,
+          "distance": 30.1
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            917,
+            402,
+            968,
+            435
+          ],
+          "center": [
+            942,
+            418
+          ],
+          "width": 51,
+          "height": 33,
+          "distance": 69.4
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            700,
+            404,
+            737,
+            425
+          ],
+          "center": [
+            718,
+            414
+          ],
+          "width": 37,
+          "height": 21,
+          "distance": 83.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0140",
+      "centre": 667,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.73,
+          "box": [
+            924,
+            401,
+            974,
+            438
+          ],
+          "center": [
+            949,
+            419
+          ],
+          "width": 50,
+          "height": 37,
+          "distance": 66.7
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.5,
+          "box": [
+            696,
+            405,
+            732,
+            426
+          ],
+          "center": [
+            714,
+            415
+          ],
+          "width": 36,
+          "height": 21,
+          "distance": 83.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0150",
+      "centre": 672,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.57,
+          "box": [
+            931,
+            404,
+            984,
+            438
+          ],
+          "center": [
+            957,
+            421
+          ],
+          "width": 53,
+          "height": 34,
+          "distance": 68.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0160",
+      "centre": 686,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            940,
+            407,
+            992,
+            443
+          ],
+          "center": [
+            966,
+            425
+          ],
+          "width": 52,
+          "height": 36,
+          "distance": 55.1
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0170",
+      "centre": 703,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.56,
+          "box": [
+            945,
+            403,
+            1005,
+            440
+          ],
+          "center": [
+            975,
+            421
+          ],
+          "width": 60,
+          "height": 37,
+          "distance": 66.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0180",
+      "centre": 711,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": true,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            954,
+            403,
+            1014,
+            443
+          ],
+          "center": [
+            984,
+            423
+          ],
+          "width": 60,
+          "height": 40,
+          "distance": 52.9
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.46,
+          "box": [
+            693,
+            409,
+            729,
+            430
+          ],
+          "center": [
+            711,
+            419
+          ],
+          "width": 36,
+          "height": 21,
+          "distance": 83.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0190",
+      "centre": 719,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.57,
+          "box": [
+            960,
+            404,
+            1020,
+            446
+          ],
+          "center": [
+            990,
+            425
+          ],
+          "width": 60,
+          "height": 42,
+          "distance": 44.9
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0200",
+      "centre": 706,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.45,
+          "box": [
+            970,
+            403,
+            1031,
+            446
+          ],
+          "center": [
+            1000,
+            424
+          ],
+          "width": 61,
+          "height": 43,
+          "distance": 44.5
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0210",
+      "centre": 697,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.56,
+          "box": [
+            976,
+            402,
+            1046,
+            447
+          ],
+          "center": [
+            1011,
+            424
+          ],
+          "width": 70,
+          "height": 45,
+          "distance": 41.9
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0220",
+      "centre": 677,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.59,
+          "box": [
+            7,
+            418,
+            90,
+            450
+          ],
+          "center": [
+            48,
+            434
+          ],
+          "width": 83,
+          "height": 32,
+          "distance": 45.2
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0230",
+      "centre": 677,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.57,
+          "box": [
+            80,
+            413,
+            149,
+            444
+          ],
+          "center": [
+            114,
+            428
+          ],
+          "width": 69,
+          "height": 31,
+          "distance": 56.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.63,
+          "box": [
+            215,
+            409,
+            272,
+            437
+          ],
+          "center": [
+            243,
+            423
+          ],
+          "width": 57,
+          "height": 28,
+          "distance": 73.8
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0240",
+      "centre": 678,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.61,
+          "box": [
+            0,
+            411,
+            89,
+            450
+          ],
+          "center": [
+            44,
+            430
+          ],
+          "width": 89,
+          "height": 39,
+          "distance": 40.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0250",
+      "centre": 675,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            1031,
+            400,
+            1116,
+            455
+          ],
+          "center": [
+            1073,
+            427
+          ],
+          "width": 85,
+          "height": 55,
+          "distance": 30.3
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0260",
+      "centre": 681,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.64,
+          "box": [
+            1042,
+            398,
+            1136,
+            456
+          ],
+          "center": [
+            1089,
+            427
+          ],
+          "width": 94,
+          "height": 58,
+          "distance": 28.9
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.49,
+          "box": [
+            43,
+            414,
+            102,
+            447
+          ],
+          "center": [
+            72,
+            430
+          ],
+          "width": 59,
+          "height": 33,
+          "distance": 48.5
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0270",
+      "centre": 691,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8,
+          "box": [
+            1061,
+            398,
+            1162,
+            461
+          ],
+          "center": [
+            1111,
+            429
+          ],
+          "width": 101,
+          "height": 63,
+          "distance": 25.2
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0280",
+      "centre": 693,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.72,
+          "box": [
+            1079,
+            400,
+            1187,
+            468
+          ],
+          "center": [
+            1133,
+            434
+          ],
+          "width": 108,
+          "height": 68,
+          "distance": 21.9
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.48,
+          "box": [
+            213,
+            408,
+            270,
+            437
+          ],
+          "center": [
+            241,
+            422
+          ],
+          "width": 57,
+          "height": 29,
+          "distance": 72.8
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0290",
+      "centre": 683,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.75,
+          "box": [
+            1095,
+            402,
+            1216,
+            474
+          ],
+          "center": [
+            1155,
+            438
+          ],
+          "width": 121,
+          "height": 72,
+          "distance": 19.8
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0300",
+      "centre": 686,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.72,
+          "box": [
+            1120,
+            394,
+            1250,
+            467
+          ],
+          "center": [
+            1185,
+            430
+          ],
+          "width": 130,
+          "height": 73,
+          "distance": 21.3
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0310",
+      "centre": 675,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.62,
+          "box": [
+            1147,
+            386,
+            1279,
+            468
+          ],
+          "center": [
+            1213,
+            427
+          ],
+          "width": 132,
+          "height": 82,
+          "distance": 19.8
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.55,
+          "box": [
+            1144,
+            387,
+            1279,
+            468
+          ],
+          "center": [
+            1211,
+            427
+          ],
+          "width": 135,
+          "height": 81,
+          "distance": 29.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0320",
+      "centre": 681,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            1174,
+            383,
+            1279,
+            471
+          ],
+          "center": [
+            1226,
+            427
+          ],
+          "width": 105,
+          "height": 88,
+          "distance": 18.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0330",
+      "centre": 674,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.71,
+          "box": [
+            1209,
+            382,
+            1279,
+            471
+          ],
+          "center": [
+            1244,
+            426
+          ],
+          "width": 70,
+          "height": 89,
+          "distance": 18.3
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.53,
+          "box": [
+            1207,
+            384,
+            1279,
+            473
+          ],
+          "center": [
+            1243,
+            428
+          ],
+          "width": 72,
+          "height": 89,
+          "distance": 26.7
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0340",
+      "centre": 669,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0350",
+      "centre": 665,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.67,
+          "box": [
+            0,
+            408,
+            61,
+            449
+          ],
+          "center": [
+            30,
+            428
+          ],
+          "width": 61,
+          "height": 41,
+          "distance": 40.9
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0360",
+      "centre": 676,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0370",
+      "centre": 678,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0380",
+      "centre": 671,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.51,
+          "box": [
+            111,
+            408,
+            193,
+            441
+          ],
+          "center": [
+            152,
+            424
+          ],
+          "width": 82,
+          "height": 33,
+          "distance": 64.4
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0390",
+      "centre": 658,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0400",
+      "centre": 654,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0410",
+      "centre": 650,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0420",
+      "centre": 654,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0430",
+      "centre": 659,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0440",
+      "centre": 651,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0450",
+      "centre": 648,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.47,
+          "box": [
+            169,
+            408,
+            230,
+            432
+          ],
+          "center": [
+            199,
+            420
+          ],
+          "width": 61,
+          "height": 24,
+          "distance": 78.6
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0460",
+      "centre": 648,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0470",
+      "centre": 664,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0480",
+      "centre": 664,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0490",
+      "centre": 660,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0500",
+      "centre": 672,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0510",
+      "centre": 661,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0520",
+      "centre": 657,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0530",
+      "centre": 658,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0540",
+      "centre": 665,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0550",
+      "centre": 674,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.65,
+          "box": [
+            0,
+            414,
+            70,
+            446
+          ],
+          "center": [
+            35,
+            430
+          ],
+          "width": 70,
+          "height": 32,
+          "distance": 50.9
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0560",
+      "centre": 672,
+      "status": "SAFE",
+      "advice": "GO STRAIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0570",
+      "centre": 689,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0580",
+      "centre": 699,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0590",
+      "centre": 709,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0600",
+      "centre": 703,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0610",
+      "centre": 716,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0620",
+      "centre": 719,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.45,
+          "box": [
+            88,
+            404,
+            173,
+            439
+          ],
+          "center": [
+            130,
+            421
+          ],
+          "width": 85,
+          "height": 35,
+          "distance": 68.0
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0630",
+      "centre": 727,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.58,
+          "box": [
+            105,
+            406,
+            205,
+            443
+          ],
+          "center": [
+            155,
+            424
+          ],
+          "width": 100,
+          "height": 37,
+          "distance": 54.5
+        }
+      ]
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0640",
+      "centre": 702,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0650",
+      "centre": 701,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0660",
+      "centre": 688,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0670",
+      "centre": 681,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    },
+    {
+      "source": "solidYellowLeft",
+      "name": "solidYellowLeft_0680",
+      "centre": 682,
+      "status": "SAFE",
+      "advice": "TURN RIGHT",
+      "corridor": false,
+      "detections": []
+    }
+  ],
+  "confidence_sweep": [
+    {
+      "conf": 0.25,
+      "detections": 231,
+      "frames_with": 72,
+      "median_d": 68.7,
+      "within_12": 4
+    },
+    {
+      "conf": 0.35,
+      "detections": 179,
+      "frames_with": 69,
+      "median_d": 64.6,
+      "within_12": 4
+    },
+    {
+      "conf": 0.45,
+      "detections": 137,
+      "frames_with": 66,
+      "median_d": 52.9,
+      "within_12": 4
+    },
+    {
+      "conf": 0.55,
+      "detections": 91,
+      "frames_with": 58,
+      "median_d": 29.6,
+      "within_12": 4
+    },
+    {
+      "conf": 0.65,
+      "detections": 49,
+      "frames_with": 36,
+      "median_d": 21.2,
+      "within_12": 4
+    },
+    {
+      "conf": 0.75,
+      "detections": 23,
+      "frames_with": 19,
+      "median_d": 16.7,
+      "within_12": 4
+    }
+  ]
+}

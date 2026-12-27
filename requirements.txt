@@ -1,0 +1,8 @@
+# Versions reported in the paper (Python 3.13)
+opencv-python==5.0.0.*
+ultralytics==8.4.174
+torch==2.14.1
+torchvision==0.29.1
+numpy>=2.1
+pillow>=9.5.0
+matplotlib>=3.7.0

@@ -1,0 +1,122 @@
+{
+  "stills": [
+    {
+      "image": "solidWhiteCurve",
+      "lines": 2,
+      "centre": 718,
+      "error": 78,
+      "segments": 8
+    },
+    {
+      "image": "solidWhiteRight",
+      "lines": 2,
+      "centre": 662,
+      "error": 22,
+      "segments": 8
+    },
+    {
+      "image": "solidYellowCurve",
+      "lines": 2,
+      "centre": 679,
+      "error": 39,
+      "segments": 11
+    },
+    {
+      "image": "solidYellowCurve2",
+      "lines": 2,
+      "centre": 689,
+      "error": 49,
+      "segments": 9
+    },
+    {
+      "image": "solidYellowLeft",
+      "lines": 2,
+      "centre": 660,
+      "error": 20,
+      "segments": 11
+    },
+    {
+      "image": "whiteCarLaneSwitch",
+      "lines": 2,
+      "centre": 703,
+      "error": 63,
+      "segments": 11
+    }
+  ],
+  "videos": {
+    "solidWhiteRight": {
+      "frames": 221,
+      "both": 221,
+      "centre_mean": 672.2714932126697,
+      "centre_sd": 28.46015794190201,
+      "error_mean": 32.27149321266968,
+      "jitter_mean": 3.85,
+      "jitter_p95": 9.0,
+      "jitter_max": 23.0,
+      "jumps_over_50": 0,
+      "left_pct": 0.0,
+      "right_pct": 35.294117647058826,
+      "straight_pct": 64.70588235294117,
+      "latency": {
+        "Gray+Blur+Canny": {
+          "mean": 2.3661932128187106,
+          "p95": 3.8420999990194105
+        },
+        "ROI mask": {
+          "mean": 0.4671276016297805,
+          "p95": 0.9992000050260685
+        },
+        "HoughLinesP": {
+          "mean": 2.688287330590656,
+          "p95": 4.16590000531869
+        },
+        "Slope split + polyfit": {
+          "mean": 0.5861746601413248,
+          "p95": 0.9757000007084571
+        },
+        "Overlay + centre": {
+          "mean": 4.686505429981891,
+          "p95": 6.913199998962227
+        }
+      },
+      "latency_total": 10.794288235162364
+    },
+    "solidYellowLeft": {
+      "frames": 681,
+      "both": 681,
+      "centre_mean": 676.0484581497798,
+      "centre_sd": 19.427239187263442,
+      "error_mean": 36.048458149779734,
+      "jitter_mean": 4.492647058823529,
+      "jitter_p95": 12.049999999999955,
+      "jitter_max": 24.0,
+      "jumps_over_50": 0,
+      "left_pct": 0.0,
+      "right_pct": 46.69603524229075,
+      "straight_pct": 53.30396475770925,
+      "latency": {
+        "Gray+Blur+Canny": {
+          "mean": 2.5899259911026298,
+          "p95": 3.945499993278645
+        },
+        "ROI mask": {
+          "mean": 0.497408076492463,
+          "p95": 0.9541999970679171
+        },
+        "HoughLinesP": {
+          "mean": 2.722517474312246,
+          "p95": 3.5356999942450784
+        },
+        "Slope split + polyfit": {
+          "mean": 0.6703048458533319,
+          "p95": 1.0595999992801808
+        },
+        "Overlay + centre": {
+          "mean": 5.301107048345836,
+          "p95": 7.646099998964928
+        }
+      },
+      "latency_total": 11.781263436106507
+    }
+  }
+}

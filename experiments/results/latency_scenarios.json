@@ -1,0 +1,111 @@
+{
+  "latency": [
+    {
+      "stage": "Lane detection",
+      "mean": 19.890397500330437,
+      "median": 19.360150003194576,
+      "p95": 24.186125000051106
+    },
+    {
+      "stage": "YOLOv8n detect + distance",
+      "mean": 71.00273749965709,
+      "median": 72.94275000094785,
+      "p95": 82.44771499521448
+    },
+    {
+      "stage": "Obstacle avoidance + HUD",
+      "mean": 4.968547500084242,
+      "median": 4.907700000330806,
+      "p95": 6.218380002246704
+    },
+    {
+      "stage": "Navigation advisory + HUD",
+      "mean": 0.14669250022052438,
+      "median": 0.1443999972252641,
+      "p95": 0.1852599987614667
+    },
+    {
+      "stage": "End-to-end",
+      "mean": 96.00837500029229,
+      "median": 98.72825000275043,
+      "p95": 108.72353500344616
+    }
+  ],
+  "fps": 10.415758000246912,
+  "frames": 80,
+  "scenario_lane_centre": 686,
+  "scenarios": [
+    {
+      "scenario": "car far, in corridor",
+      "box": [
+        651,
+        452,
+        721,
+        500
+      ],
+      "distance": 22.2,
+      "status": "SAFE",
+      "advice": "TURN RIGHT"
+    },
+    {
+      "scenario": "car mid, left of centre",
+      "box": [
+        536,
+        420,
+        656,
+        520
+      ],
+      "distance": 12.2,
+      "status": "SAFE",
+      "advice": "TURN RIGHT"
+    },
+    {
+      "scenario": "car mid, right of centre",
+      "box": [
+        696,
+        440,
+        826,
+        540
+      ],
+      "distance": 11.4,
+      "status": "SLOW DOWN",
+      "advice": "CHANGE LANE LEFT"
+    },
+    {
+      "scenario": "car near, in corridor",
+      "box": [
+        586,
+        380,
+        786,
+        560
+      ],
+      "distance": 7.3,
+      "status": "SLOW DOWN",
+      "advice": "CHANGE LANE LEFT"
+    },
+    {
+      "scenario": "pedestrian near",
+      "box": [
+        656,
+        430,
+        716,
+        600
+      ],
+      "distance": 7.5,
+      "status": "SLOW DOWN",
+      "advice": "CHANGE LANE LEFT"
+    },
+    {
+      "scenario": "truck beside lane",
+      "box": [
+        936,
+        330,
+        1136,
+        560
+      ],
+      "distance": 9.8,
+      "status": "SAFE",
+      "advice": "TURN RIGHT"
+    }
+  ]
+}

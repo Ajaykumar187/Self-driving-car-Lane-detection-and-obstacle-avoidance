@@ -1,0 +1,495 @@
+{
+  "hough_threshold": [
+    {
+      "value": 20,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 7.616438356164384,
+        "dev": 5.216216216216216
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 9.309734513274336,
+        "dev": 6.740088105726873
+      }
+    },
+    {
+      "value": 40,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 5.191780821917808,
+        "dev": 3.7027027027027026
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 6.349557522123894,
+        "dev": 4.6784140969163
+      }
+    },
+    {
+      "value": 60,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.767123287671233,
+        "dev": 3.324324324324324
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.628318584070796,
+        "dev": 3.933920704845815
+      }
+    },
+    {
+      "value": 80,
+      "shipped": true,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.0
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.0
+      }
+    },
+    {
+      "value": 100,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.9324324324324325,
+        "jitter": 44.24657534246575,
+        "dev": 22.45945945945946
+      },
+      "solidYellowLeft": {
+        "both": 0.9955947136563876,
+        "jitter": 8.08849557522124,
+        "dev": 5.140969162995595
+      }
+    },
+    {
+      "value": 140,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.7432432432432432,
+        "jitter": 144.93150684931507,
+        "dev": 76.62162162162163
+      },
+      "solidYellowLeft": {
+        "both": 0.7444933920704846,
+        "jitter": 114.38495575221239,
+        "dev": 78.00440528634361
+      }
+    },
+    {
+      "value": 200,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.4594594594594595,
+        "jitter": 144.84931506849315,
+        "dev": 157.6216216216216
+      },
+      "solidYellowLeft": {
+        "both": 0.42731277533039647,
+        "jitter": 142.31858407079645,
+        "dev": 168.9339207048458
+      }
+    }
+  ],
+  "canny": [
+    {
+      "value": [
+        30,
+        90
+      ],
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 5.287671232876712,
+        "dev": 2.945945945945946
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.469026548672566,
+        "dev": 4.634361233480176
+      }
+    },
+    {
+      "value": [
+        50,
+        150
+      ],
+      "shipped": true,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.0
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.0
+      }
+    },
+    {
+      "value": [
+        80,
+        200
+      ],
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 5.602739726027397,
+        "dev": 3.310810810810811
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 4.615044247787611,
+        "dev": 3.7665198237885464
+      }
+    },
+    {
+      "value": [
+        100,
+        250
+      ],
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.972972972972973,
+        "jitter": 20.794520547945204,
+        "dev": 10.824324324324325
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.1415929203539825,
+        "dev": 5.656387665198238
+      }
+    },
+    {
+      "value": [
+        150,
+        300
+      ],
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.9459459459459459,
+        "jitter": 36.67123287671233,
+        "dev": 18.58108108108108
+      },
+      "solidYellowLeft": {
+        "both": 0.22026431718061673,
+        "jitter": 52.9054054054054,
+        "dev": 225.82222222222222
+      }
+    }
+  ],
+  "roi_ratio": [
+    {
+      "value": 0.5,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.383561643835616,
+        "dev": 3.2567567567567566
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 8.491150442477876,
+        "dev": 6.563876651982379
+      }
+    },
+    {
+      "value": 0.55,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.273972602739726,
+        "dev": 3.4324324324324325
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 6.008849557522124,
+        "dev": 4.753303964757709
+      }
+    },
+    {
+      "value": 0.6,
+      "shipped": true,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.0
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.0
+      }
+    },
+    {
+      "value": 0.65,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.8918918918918919,
+        "jitter": 65.24657534246575,
+        "dev": 33.62162162162162
+      },
+      "solidYellowLeft": {
+        "both": 0.9691629955947136,
+        "jitter": 22.469026548672566,
+        "dev": 13.462555066079295
+      }
+    },
+    {
+      "value": 0.7,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.6891891891891891,
+        "jitter": 142.45205479452054,
+        "dev": 91.14864864864865
+      },
+      "solidYellowLeft": {
+        "both": 0.4889867841409692,
+        "jitter": 141.08849557522123,
+        "dev": 150.74008810572687
+      }
+    }
+  ],
+  "max_gap": [
+    {
+      "value": 10,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 0.9324324324324325,
+        "jitter": 43.52054794520548,
+        "dev": 21.7972972972973
+      },
+      "solidYellowLeft": {
+        "both": 0.973568281938326,
+        "jitter": 21.27433628318584,
+        "dev": 11.211453744493392
+      }
+    },
+    {
+      "value": 40,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 3.9726027397260273,
+        "dev": 1.554054054054054
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.548672566371682,
+        "dev": 2.7048458149779737
+      }
+    },
+    {
+      "value": 80,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.013698630136986,
+        "dev": 0.6486486486486487
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.5265486725663715,
+        "dev": 1.0440528634361232
+      }
+    },
+    {
+      "value": 120,
+      "shipped": true,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.0
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.0
+      }
+    },
+    {
+      "value": 200,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.342465753424658,
+        "dev": 0.5540540540540541
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.81858407079646,
+        "dev": 1.052863436123348
+      }
+    }
+  ],
+  "min_length": [
+    {
+      "value": 10,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.095890410958904,
+        "dev": 0.24324324324324326
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.663716814159292,
+        "dev": 0.28193832599118945
+      }
+    },
+    {
+      "value": 25,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.013698630136986,
+        "dev": 0.10810810810810811
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.16299559471365638
+      }
+    },
+    {
+      "value": 40,
+      "shipped": true,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.0
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.743362831858407,
+        "dev": 0.0
+      }
+    },
+    {
+      "value": 80,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.068493150684931,
+        "dev": 0.6891891891891891
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 6.0,
+        "dev": 0.9030837004405287
+      }
+    },
+    {
+      "value": 150,
+      "shipped": false,
+      "solidWhiteRight": {
+        "both": 1.0,
+        "jitter": 4.534246575342466,
+        "dev": 1.9864864864864864
+      },
+      "solidYellowLeft": {
+        "both": 1.0,
+        "jitter": 5.380530973451328,
+        "dev": 2.2202643171806167
+      }
+    }
+  ],
+  "grid": {
+    "ratios": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "thresholds": [
+      40,
+      60,
+      80,
+      100,
+      140
+    ],
+    "solidWhiteRight": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.918918918918919
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8918918918918919
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9324324324324325,
+        0.7432432432432432
+      ],
+      [
+        1.0,
+        1.0,
+        0.8918918918918919,
+        0.7567567567567568,
+        0.5540540540540541
+      ],
+      [
+        0.7567567567567568,
+        0.7162162162162162,
+        0.6891891891891891,
+        0.581081081081081,
+        0.47297297297297297
+      ]
+    ],
+    "solidYellowLeft": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9691629955947136
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9955947136563876,
+        0.9295154185022027
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9955947136563876,
+        0.7444933920704846
+      ],
+      [
+        1.0,
+        1.0,
+        0.9691629955947136,
+        0.8061674008810573,
+        0.5462555066079295
+      ],
+      [
+        0.5550660792951542,
+        0.5374449339207048,
+        0.4889867841409692,
+        0.42731277533039647,
+        0.3568281938325991
+      ]
+    ]
+  }
+}
